@@ -1,0 +1,185 @@
+
+body {
+    background-image: url(img/bgsampul.png);
+
+    background-position: center top;
+}
+
+.container {
+    position: relative;
+    width: 100%;
+
+}
+.sampul {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.geto {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    margin-top: 130px;
+}
+
+.geto p {
+    position: absolute;
+    z-index: 1;
+}
+
+.judull {
+       display: flex;
+    width: 100%;
+    justify-content: center;
+    margin-top: 100px;
+}
+
+.tab {
+    display: flex;
+    gap: 20px;
+}
+
+.tablinks {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.tablinks.active {
+    font-weight: bold;
+}
+
+.tabcontent {
+    display: none;
+    margin-top: 30px;
+}
+
+.interest {
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.interestbg {
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.interestbg img {
+    display: block;
+}
+
+.interesttable {
+    position: absolute;
+    top: 0;
+    left: 51%;
+    transform: translateX(-50%);
+
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+} 
+
+.tab {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 100px;
+}
+
+.tablinks {
+    background-color: #f3b5cf;
+    border: none;
+    padding: 10px 25px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.tablinks.active {
+    background-color: #e88fb5;
+}
+
+@media screen and (max-width: 485px) {
+
+    body {
+        background-repeat: no-repeat;
+        background-size: 100% auto;
+    }
+   
+    .container {
+        width: 100%;
+    }
+
+    .sampul {
+        display: flex;
+        width: 100% ;
+        justify-content: center;
+    }
+
+    .sampul img {
+        width: 60%;
+        height: auto;
+        display: flex;
+        justify-content: center;
+    }
+
+    .geto {
+        display: flex;
+        width: 100%;
+        justify-content: center;
+        margin-top: 70px;
+    }
+
+    .geto img {
+        width: 100%;
+        height: auto;
+    }
+
+    .judull {
+        display: flex;
+        width: 100%;
+        justify-content: center;
+        margin-top: 60px;
+    }
+
+    .judull img {
+        width: 100%;
+        height: auto;
+    }
+
+    .interest {
+           display: flex;
+        width: 100%;
+        justify-content: center;
+        margin-top: 60px;
+    }
+    .interest img {
+        width: 100%;
+        height: auto;
+    }
+
+    .interesttable {
+          width: 100%;
+        height: auto;
+    }
+ .tab {
+        width: 100%;
+        justify-content: center;
+        gap: 5px;
+        margin-top: 50px;
+    }
+
+    .tablinks {
+        padding: 6px 12px;
+        font-size: 12px;
+    }
+
+  .tabcontent img {
+        width: 400px;
+        height: auto;
+        max-width: 100%; }
